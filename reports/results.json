@@ -1,0 +1,32 @@
+{
+  "best_model": "Neural Network",
+  "models": {
+    "Random Forest": {
+      "r2": 0.7782,
+      "mae": 3.7514,
+      "rmse": 4.7167
+    },
+    "XGBoost": {
+      "r2": 0.8846,
+      "mae": 2.6583,
+      "rmse": 3.4017
+    },
+    "Neural Network": {
+      "r2": 0.894,
+      "mae": 2.6142,
+      "rmse": 3.2612
+    }
+  },
+  "feature_importance": {
+    "voltage": 0.4144,
+    "temperature": 0.2646,
+    "pressure": 0.0953,
+    "deposition_thickness": 0.0752,
+    "plasma_power": 0.0413,
+    "humidity": 0.0386,
+    "wafer_rotation": 0.0201,
+    "etching_duration": 0.0184,
+    "gas_flow_rate": 0.0162,
+    "spin_speed": 0.0159
+  }
+}
